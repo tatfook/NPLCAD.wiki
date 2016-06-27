@@ -1,4 +1,4 @@
-# NPL-CAD
+# NPLCAD
 Welcome to the NPLCAD wiki!
 
 This project is based on [openjscad.org](http://openjscad.org/), we want to achieve such functions by [NPL](https://github.com/LiXizhi/NPL). 
