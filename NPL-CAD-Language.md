@@ -119,7 +119,7 @@ node( translate=5,0,0,  color="blue"){
    - include
    - include_once
    - echo | log | print
-   - __FILE__: current filename
+   - \_\_FILE\_\_: current filename
 - scene context:
    - getNode
    - setNode
