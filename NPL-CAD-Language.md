@@ -146,3 +146,12 @@ node( translate=5,0,0,  color="blue"){
    - Node: Node.create,...
    - CSGModel:
    - CSG:
+### operator parameters
+An operator will always use its child nodes as its parameters until pop().
+Each boolean operator will create an anonymous node, which will enclose all child commands until its parent `pop()` range. 
+
+### `pop` operation
+`pop and push` are explicitly named nodes, which can be used to specify the range of commands within. 
+
+`translate(1,0,0)` will translate relative to current transform. 
+`translate(1,0,0, "world")` 
