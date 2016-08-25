@@ -125,23 +125,79 @@ node( translate=5,0,0,  color="blue"){
    - setNode
    - node(current node object)
    - push
+```lua
+push();
+```
    - pop
+```lua
+pop();
+```
 - transformations:
    - translate
+```lua
+translate(x,y,z)
+```
    - rotate
+```lua
+rotate(x,y,z);
+```
    - scale
+```lua
+scale(x,y,z);
+```
    - color
+```lua
+color(r,g,b);
+color(1,0,0);-- red
+```
 - drawables:
    - circle
    - square
    - sphere
+```lua
+sphere();
+sphere({
+  radius = 1,
+  slices = 16,
+  stacks = 8,
+  center = {0,0,0},
+  color = {1,1,1},
+});
+```
    - cube
+```lua
+cube();
+cube({
+  radius = {1,1,1},
+  center = {0,0,0},
+  color = {1,1,1},
+});
+```
    - cylinder
+```lua
+cylinder();
+cylinder({
+  from = {0,-1,0},
+  to = {0,1,0},
+  radius = 1,
+  slices = 16,
+  color = {1,1,1},
+});
+```
    - text
 - boolean operations:
    - union
+```lua
+union();
+```
    - difference
+```lua
+difference();
+```
    - intersection
+```lua
+intersection();
+```
 - API namespaces:
    - Node: Node.create,...
    - CSGModel:
