@@ -15,4 +15,4 @@ Following are the resources we need:
 - Compile to *.bmax file side by side with *.nplcad file
 - BlockModel support *.nplcad (and *.stl file) for display
 
-> NPL CAD Editor advice: double left click anywhere on the 3D render scene to select/open the code editor. right click(drag) to rotate. This is same as in Paracraft. 
+> NPL CAD Editor advice: double click anywhere on the 3D container scene to select/open the code editor. right click(drag) to rotate. This is same as in Paracraft. 
