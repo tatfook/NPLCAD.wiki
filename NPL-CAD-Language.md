@@ -180,6 +180,8 @@ cylinder({
   from = {0,-1,0},
   to = {0,1,0},
   radius = 1,
+  radiusStart = 1,
+  radiusEnd = 1,
   slices = 16,
   color = {1,1,1},
 });
