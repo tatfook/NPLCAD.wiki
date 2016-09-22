@@ -6,20 +6,31 @@ NPL CAD 是[paracraft](http://paracraft.cn/)的Mod插件。 目的是让用户�
 - CAD模型可3D打印，或导入到Paracraft世界中变成bmax模型
 
 ![9](https://cloud.githubusercontent.com/assets/94537/18734888/20a1fcc8-80ab-11e6-8398-daa51d886305.png)
-![2](https://cloud.githubusercontent.com/assets/94537/18734890/2c51d4bc-80ab-11e6-9493-87d8d2fb9ea0.png)
 
 ## 安装方法
 
 > 目前比较繁琐， 未来会更方便安装和开启
 
 - 启动Paracraft，点击[插件]
+
+![image](https://cloud.githubusercontent.com/assets/94537/18734902/58ed0ab4-80ab-11e6-8275-61d1a9313ddf.png)
+
 - 下载NPLCAD的zip安装包到Mod目录
 - 在Paracraft的[插件]界面中开启NPLCAD Mod
+
+![image](https://cloud.githubusercontent.com/assets/94537/18734910/690c83e8-80ab-11e6-87c0-a48342378dd2.png)
+
 - 进入Paracraft的任意世界，按F11开启NPL Code wiki， 访问[[http://localhost:8099/NPLCAD]]
+
+![2](https://cloud.githubusercontent.com/assets/94537/18734890/2c51d4bc-80ab-11e6-9493-87d8d2fb9ea0.png)
 
 ## 命令手册
 
-TODO: 
+点击帮助按钮可查看命令手册：
 
+![image](https://cloud.githubusercontent.com/assets/94537/18734931/be843b9a-80ab-11e6-90b5-a564dca7c227.png)
+
+TODO: 
+详细命令解释
 
 ## 
