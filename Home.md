@@ -15,7 +15,7 @@ NPL CAD 是[paracraft](http://paracraft.cn/)的Mod插件。 目的是让用户�
 
 ![image](https://cloud.githubusercontent.com/assets/94537/18734902/58ed0ab4-80ab-11e6-8275-61d1a9313ddf.png)
 
-- 下载NPLCAD的zip安装包到Mod目录
+- 下载NPLCAD的zip安装包到Mod目录: [下载地址](https://github.com/tatfook/NPLCAD/releases)
 - 在Paracraft的[插件]界面中开启NPLCAD Mod
 
 ![image](https://cloud.githubusercontent.com/assets/94537/18734910/690c83e8-80ab-11e6-87c0-a48342378dd2.png)
