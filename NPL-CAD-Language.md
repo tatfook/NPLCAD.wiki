@@ -120,85 +120,67 @@ node( translate=5,0,0,  color="blue"){
    - include_once
    - echo | log | print
    - \_\_FILE\_\_: current filename
-- scene context:
-   - getNode
-   - setNode
-   - node(current node object)
+- space stack operations:
    - push
-```lua
-push();
-```
    - pop
 ```lua
+push();
 pop();
+```
+- boolean operations:
+   - union
+   - difference
+   - intersection
+```lua
+union();
+difference();
+intersection();
 ```
 - transformations:
    - translate
-```lua
-translate(x,y,z)
-```
    - rotate
-```lua
-rotate(x,y,z);
-```
    - scale
 ```lua
+translate(x,y,z);
+rotate(x,y,z);
 scale(x,y,z);
 ```
-   - color
+- color
 ```lua
 color(r,g,b);
 color(1,0,0);-- red
 ```
 - drawables:
-   - circle
-   - square
-   - sphere
-```lua
-sphere();
-sphere({
-  radius = 1,
-  slices = 16,
-  stacks = 8,
-  center = {0,0,0},
-  color = {1,1,1},
-});
-```
    - cube
+   - sphere
+   - cylinder
+- cube
 ```lua
-cube();
-cube({
-  radius = {1,1,1},
-  center = {0,0,0},
-  color = {1,1,1},
-});
+cube(); 
+cube(1);
+cube({size = 1});
+cube({size = {1,2,3}});
+cube({size = 1, center = true}); -- default center:false
+cube({size = 1, center = {true,true,false}}); -- individual axis center true or false
 ```
+- sphere
+```lua
+sphere();                          
+sphere(1);
+sphere({r = 2});                    -- Note: center = true is default 
+sphere({r = 2, center = false});    
+sphere({r = 2, center = {true, true, false}}); -- individual axis center 
+sphere({r = 2, fn = 100 });
+``` 
    - cylinder
 ```lua
-cylinder();
-cylinder({
-  from = {0,-1,0},
-  to = {0,1,0},
-  radius = 1,
-  radiusStart = 1,
-  radiusEnd = 1,
-  slices = 16,
-  color = {1,1,1},
-});
-```
-   - text
-- boolean operations:
-   - union
-```lua
-union();
-```
-   - difference
-```lua
-difference();
-```
-   - intersection
-```lua
-intersection();
+cylinder({r = 1, h = 10});                 
+cylinder({d = 1, h = 10});
+cylinder({r = 1, h = 10, center = true});   -- default: center = false
+cylinder({r = 1, h = 10, center = {true, true, false}});  -- individual x,y,z center flags
+cylinder({r1 = 3, r2 = 0, h = 10});
+cylinder({d1 = 1, d2 = 0.5, h = 10});
+cylinder({from = {0,0,0}, to = {0,0,10}, r1 = 1, r2 = 2, fn = 50});
 ```
 - API namespaces:
    - Node: Node.create,...
