@@ -141,14 +141,25 @@ intersection();
    - rotate
    - scale
 ```lua
-translate(x,y,z);
-rotate(x,y,z);
-scale(x,y,z);
+translate({0,0,10});		--create a new parent node and set translation value 
+translate({0,0,10},obj);	--set translation value with obj  
+
+rotate(2);				--create a new parent node and set rotation value          
+rotate(2,obj);			--set rotation value with obj          
+rotate({1,2,3});		--create a new parent node and set rotation value          
+rotate({1,2,3},obj);	--set rotation value with obj  
+
+scale(2);			--create a new parent node and set scale value          
+scale(2,obj);		--set scale value with obj          
+scale({1,2,3});		--create a new parent node and set scale value          
+scale({1,2,3},obj); --set scale value with obj  
 ```
 - color
 ```lua
-color(r,g,b);
-color(1,0,0);-- red
+color({r,g,b});		--create a new parent node and set color value 
+color({r,g,b},obj);     --set color value with obj 
+color(color_name);	--create a new parent node and set color value with color name
+color(color_name,obj)	--set color value with obj 
 ```
 - drawables:
    - cube
@@ -162,6 +173,9 @@ cube({size = 1});
 cube({size = {1,2,3}});
 cube({size = 1, center = true}); -- default center:false
 cube({size = 1, center = {true,true,false}}); -- individual axis center true or false
+
+local c = cube();
+color("red",c);
 ```
 - sphere
 ```lua
@@ -171,6 +185,9 @@ sphere({r = 2});                    -- Note: center = true is default
 sphere({r = 2, center = false});    
 sphere({r = 2, center = {true, true, false}}); -- individual axis center 
 sphere({r = 2, fn = 100 });
+
+local sp = sphere();
+color("red",sp);
 ``` 
    - cylinder
 ```lua
@@ -181,6 +198,9 @@ cylinder({r = 1, h = 10, center = {true, true, false}});  -- individual x,y,z ce
 cylinder({r1 = 3, r2 = 0, h = 10});
 cylinder({d1 = 1, d2 = 0.5, h = 10});
 cylinder({from = {0,0,0}, to = {0,0,10}, r1 = 1, r2 = 2, fn = 50});
+
+local cy = cylinder();
+color("red",cy);
 ```
 - API namespaces:
    - Node: Node.create,...
