@@ -154,7 +154,7 @@ scale(2,obj);		--set scale value with obj
 scale({1,2,3});		--create a new parent node and set scale value          
 scale({1,2,3},obj); --set scale value with obj  
 ```
-- color
+- color [css3-color](http://www.w3.org/TR/css3-color/)
 ```lua
 color({r,g,b});		--create a new parent node and set color value 
 color({r,g,b},obj);     --set color value with obj 
