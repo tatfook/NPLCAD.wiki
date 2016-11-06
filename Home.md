@@ -5,7 +5,10 @@ NPL CAD 是[paracraft](http://paracraft.cn/)的Mod插件。 目的是让用户�
 - 学习计算机编程语言
 - CAD模型可3D打印，或导入到Paracraft世界中变成bmax模型
 
-![9](https://cloud.githubusercontent.com/assets/5885941/19759173/4b663752-9c5e-11e6-9e19-395dc52eaa3e.png)
+![image](https://cloud.githubusercontent.com/assets/94537/20040287/3c24d88c-a48f-11e6-99b0-53f25dec53d6.png)
+
+![image](https://cloud.githubusercontent.com/assets/94537/20040202/0ead3850-a48e-11e6-9bdc-2c8f76812460.png)
+
 
 ## 安装方法
 
@@ -20,9 +23,19 @@ NPL CAD 是[paracraft](http://paracraft.cn/)的Mod插件。 目的是让用户�
 
 ![image](https://cloud.githubusercontent.com/assets/94537/18734910/690c83e8-80ab-11e6-87c0-a48342378dd2.png)
 
-- 进入Paracraft的任意世界，按F11开启NPL Code wiki， 访问[[http://localhost:8099/NPLCAD]]
+- 进入任意世界， 按E键打开工具栏， 从`工具`点击选择`NPLCAD`物品
 
-![2](https://cloud.githubusercontent.com/assets/5885941/19759267/c13a6638-9c5e-11e6-8850-9e632dc0ed96.png)
+![image](https://cloud.githubusercontent.com/assets/94537/20040156/321b2910-a48d-11e6-9e17-06b539c77e26.png)
+
+- 新建文件， 并按`Ctrl+S`保存
+![image](https://cloud.githubusercontent.com/assets/94537/20040202/0ead3850-a48e-11e6-9bdc-2c8f76812460.png)
+
+- 点击`Save To BMax...` 可保存为`bmax`方块文件，在Paracraft点击右键可创建.
+![image](https://cloud.githubusercontent.com/assets/94537/20040300/859c0c1a-a48f-11e6-9cda-7f8d4955078c.png)
+
+> 也可展开为方块
+
+![image](https://cloud.githubusercontent.com/assets/94537/20040319/e1568c74-a48f-11e6-95f1-450f9556eb26.png)
 
 ## 命令手册
 
@@ -30,7 +43,7 @@ NPL CAD 是[paracraft](http://paracraft.cn/)的Mod插件。 目的是让用户�
 
 ![image](https://cloud.githubusercontent.com/assets/94537/18734931/be843b9a-80ab-11e6-90b5-a564dca7c227.png)
 
-TODO: 
-详细命令解释
+## 命令手册
 
-## 
+- [详细命令解释](NPL-CAD-Language)
+
