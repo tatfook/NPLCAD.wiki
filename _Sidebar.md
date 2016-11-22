@@ -1,2 +1,4 @@
+- [介绍和安装](home)
+- [NPLCAD命令大全](NPL CAD Language)
 - 例子
  - [[ExampleParameterModel]]
