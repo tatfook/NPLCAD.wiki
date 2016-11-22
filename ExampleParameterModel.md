@@ -118,3 +118,7 @@ CreateBottom();
 CreateVerticalSupporters();
 CreateCylinders()
 ```
+
+### 最终效果
+
+![image](https://cloud.githubusercontent.com/assets/94537/20517498/473f13ce-b0d6-11e6-90a4-92ea12ea8d69.png)
