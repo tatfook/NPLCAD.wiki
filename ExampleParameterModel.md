@@ -1,6 +1,7 @@
 
 ## NPLCAD例子： 创建参数化模型
 
+![image](https://cloud.githubusercontent.com/assets/94537/20511129/7cdeb6d6-b0b0-11e6-844a-9a9d3bb38a73.png)
 
 ```lua
 local bottom_length = 8;
