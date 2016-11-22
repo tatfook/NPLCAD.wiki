@@ -10,6 +10,13 @@ local bottom_width = 14;
 local bottom_corner_radius = 2;
 local bottom_hole_radius = 0.5;
 
+local height = 15.5;
+local backframe_thickness = 2;
+
+local outer_radius = 3.5;
+local inner_radius = 1.75;
+
+-- helper functions
 -- @param zSide: [1,-1] if zSide==1, corner is positive z, -1 is negative z direction.
 -- @param xSide: [1,-1] same as zSide. 
 function CreateCorner(radius, height, zSide, xSide)
@@ -50,5 +57,30 @@ function CreateBottom()
     pop()
 end
 
+-- create cross supporters
+function CreateVerticalSupporters()
+    push()
+        difference()
+            push()
+                translate(0, bottom_height, -bottom_width/2)
+                cube({size={backframe_thickness, height-bottom_height, bottom_width}})
+            pop()
+            local slopeAngle = math.atan(bottom_width/2-outer_radius)/(height-bottom_height-outer_radius*2);
+            push()
+                translate(0, bottom_height, bottom_width/2)
+                rotate({-slopeAngle*180/3.14, 0, 0});
+                cube({size={backframe_thickness, height*2, bottom_width}})
+            pop()
+            push()
+                translate(0, bottom_height, -bottom_width/2)
+                rotate({slopeAngle*180/3.14, 0, 0});
+                translate(0, 0, -bottom_width);
+                cube({size={backframe_thickness, height*2, bottom_width}})
+            pop()
+    pop()
+end
+
+union()
 CreateBottom();
+CreateVerticalSupporters();
 ```
