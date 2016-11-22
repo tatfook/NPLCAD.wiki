@@ -1,0 +1,53 @@
+
+## NPLCAD例子： 创建参数化模型
+
+
+```lua
+local bottom_length = 8;
+local bottom_height = 2;
+local bottom_width = 14;
+local bottom_corner_radius = 2;
+local bottom_hole_radius = 0.5;
+
+-- @param zSide: [1,-1] if zSide==1, corner is positive z, -1 is negative z direction.
+-- @param xSide: [1,-1] same as zSide. 
+function CreateCorner(radius, height, zSide, xSide)
+    push()
+    color("red")
+    difference()
+        push()
+            translate(-radius,0, -radius)
+            cube({size={radius*2, height, radius*2}})
+        pop()
+        push()
+            translate(xSide==1 and -radius*2 or 0,0, -radius)
+            cube({size={radius*2, height, radius*2}})
+        pop()
+        push()
+            translate(-radius,0, zSide==1 and -radius*2 or 0)
+            cube({size={radius*2, height, radius*2}})
+        pop()
+        cylinder({r = radius, h=height})      
+    pop()
+end
+
+-- Create the bottom of the widget
+function CreateBottom()
+    push()
+    difference()
+        push()
+            translate(0, 0, -bottom_width/2)
+            cube({size={bottom_length, bottom_height, bottom_width}})
+        pop()
+        for i=1, -1, -2 do
+            push()
+                translate(bottom_length - bottom_corner_radius, 0, (bottom_width/2-bottom_corner_radius)*i)
+                CreateCorner(bottom_corner_radius, bottom_height, i, 1);
+                cylinder({r = bottom_hole_radius, h=bottom_height})      
+            pop()
+        end
+    pop()
+end
+
+CreateBottom();
+```
