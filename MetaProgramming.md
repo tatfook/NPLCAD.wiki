@@ -33,12 +33,11 @@ symbol ( expressions ) {
 ```
 Func-expression is very similar to LISP S-expression, except that it does not break the original lua syntax very much. Yet it allows the same functional programming like in LISP. `expressions` in above code is just regular lua expression, so Func-expression has two part of inputs, one is regular expressions in brackets (),  the others are anything else inside curly brackets {}. At dynamic compile time, code inside {} can be translated in arbitrary ways according to macro definition code usually via simple code replacement or AST parsing. 
 
-If no macro is defined for `symbol`, then above code is equivalent to calling a function of name `symbol` with `expressions` followed by a `do  end`. i.e. 
+If no macro is defined for `symbol`, then above code is equivalent to calling a function of name `symbol` with `expressions`. i.e. 
 ```
-symbol ( expressions );
-do
+symbol ( expressions ){
      statements
-end
+}
 ```
 
 If a macro is defined for `symbol`, then above code may compile to a different AST according to the macro. We can dynamically define a new macro in *.npl using the `def` symbol. 
