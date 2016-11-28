@@ -1,0 +1,78 @@
+## NPL语言Meta编译器
+
+- Extend NPL syntax with a LISP like AST structure.
+- Compile *.npl source code into standard lua-compatible code (NOT byte code to support JIT) using AST (Compiler code needs to be written in NPL, please refer to metalua project)
+- Add new NPL syntax to make NPL CAD language more expressive as a DSL (domain specific language) 
+
+Our goal is to support syntax like below in NPL cad. 
+```
+translate(x,y,z){
+     for i=1, 4 do
+          rotate(i*45){  cube() }
+     end
+}
+```
+The above *.npl code will be compiled to following lua-compatible code via meta programming
+```
+push()
+   translate(x,y,z)
+      for i=1, 4 do
+         push()
+           rotate(i*45);
+           cube()
+         pop()
+      end
+pop()
+```
+
+Introduce a New LISP-like NPL AST syntax (called Func-expression)
+```
+symbol ( expressions ) {  
+     anything here is subject to the macro of symbol
+}
+```
+Func-expression is very similar to LISP S-expression, except that it does not break the original lua syntax very much. Yet it allows the same functional programming like in LISP. `expressions` in above code is just regular lua expression, so Func-expression has two part of inputs, one is regular expressions in brackets (),  the others are anything else inside curly brackets {}. At dynamic compile time, code inside {} can be translated in arbitrary ways according to macro definition code usually via simple code replacement or AST parsing. 
+
+If no macro is defined for `symbol`, then above code is equivalent to calling a function of name `symbol` with `expressions` followed by a `do  end`. i.e. 
+```
+symbol ( expressions );
+do
+     statements
+end
+```
+
+If a macro is defined for `symbol`, then above code may compile to a different AST according to the macro. We can dynamically define a new macro in *.npl using the `def` symbol. 
+```
+def (symbol_names, expressions){
+     -- generate template code here, we can support metalua syntax here ...
+}
+```
+
+NPL CAD utilizes above N-expression to create `translate|rotate|...` syntax with curly brackets, such as 
+
+```
+def ({"translate, rotate"}, ... ) {
+    push();
+        _G[ -{ symbol_name} ](...);
+        -{nplp.emit(nplp.ast)}
+    pop();
+}
+def ("scale", p1 ) {
+    push();
+        scale(p1);
+        -{nplp.emit(nplp.getsource())}
+    pop();
+}
+```
+
+Additional requirement:
+- compiled source code should try to match source code line by line to make debugging possible
+
+References:
+
+- https://github.com/fab13n/metalua   (for lexer, compiler and meta-language syntax)
+- http://metalua.luaforge.net/src/index.html#lib
+- http://metalua.luaforge.net/manual006.html#text16
+
+Music board is very interesting tutorial for 3d printing
+http://www.thingiverse.com/thing:53235
