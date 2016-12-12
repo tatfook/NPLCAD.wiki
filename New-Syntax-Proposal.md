@@ -38,3 +38,16 @@ a.translate({2,0,0})
 output(a)
 ```
 
+另外我们也可以将一个节点Drop掉， 例如：
+```
+push()
+  circle(r = 1);
+  translate({2,0,0})
+  circle(r = 1);
+pop()
+-- one can also use `local a = pop():drop()`
+local a = drop(); -- drop the last node
+
+a:rotate({45,0,0})
+output(a);
+```
