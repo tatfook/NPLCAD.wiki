@@ -34,7 +34,7 @@ circle(r = 1);
 translate({3,0,0})
 -- drop object to make it object-oriented
 local a = sphere(1):drop();
-a.translate({2,0,0})
+a:translate({2,0,0})
 translate({0,1,0})
    output(a)
 ```
