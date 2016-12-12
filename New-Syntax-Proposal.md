@@ -35,7 +35,8 @@ translate({3,0,0})
 -- drop object to make it object-oriented
 local a = sphere(1):drop();
 a.translate({2,0,0})
-output(a)
+translate({0,1,0})
+   output(a)
 ```
 
 另外我们也可以将一个节点Drop掉， 例如：
@@ -49,7 +50,8 @@ pop()
 local a = drop(); -- drop the last node
 
 a:rotate({45,0,0})
-output(a);
+translate({0,1,0})
+   output(a);
 ```
 
 ## 最理想的情况
