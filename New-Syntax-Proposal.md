@@ -51,3 +51,6 @@ local a = drop(); -- drop the last node
 a:rotate({45,0,0})
 output(a);
 ```
+
+## 最理想的情况
+最理想的情况是,通过多个Pass，同时支持Local和Global两种Transform. 这个对于未来Progressive Multi-threaded Rendering|Debugging 也有好处。 也就是当渲染时间很长时， 可以提前将一些部件先渲染出来。 
