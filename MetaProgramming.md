@@ -67,6 +67,44 @@ def ("scale", p1 ) {
 Additional requirement:
 - compiled source code should try to match source code line by line to make debugging possible
 
+### Implementation Details
+Suppose we have following function expression definition.
+```
+def("scale", p1, p2) {
+  push()
+    scale( +{=params("p1")}, p3)
+  pop()
+}
+```
+It will translate to following code after compilation using AST. 
+```
+do
+ local f = nplp.FuncExpression:new():init("scale");
+ nplp.register(f);
+
+ local f_scope = {
+   emit = function()  ... end,
+   -- helper function to get input params
+   params = function()  ...  end, 
+   -- init with an instance
+   init = function(input)  .. end
+ };
+
+ local function compile(input)
+   init(input);
+   emit("push()\n")
+   emit("scale( ")
+   params("p1")
+   emit("p3)\n")
+   emit("pop()\n")
+ end
+
+ setfenv(compile, f_scope);
+ f.compiler = compile;
+end
+```
+
+
 References:
 
 - https://github.com/fab13n/metalua   (for lexer, compiler and meta-language syntax)
@@ -75,3 +113,4 @@ References:
 
 Music board is very interesting tutorial for 3d printing
 http://www.thingiverse.com/thing:53235
+
