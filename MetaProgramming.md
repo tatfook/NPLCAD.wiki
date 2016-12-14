@@ -73,6 +73,7 @@ Suppose we have following function expression definition.
 def("scale", p1, p2) {
   push()
     scale( +{=params("p1")}, p3)
+    +{ emit(); -- emit all code }
   pop()
 }
 ```
@@ -82,25 +83,37 @@ do
  local f = nplp.FuncExpression:new():init("scale");
  nplp.register(f);
 
+-- generate compiled code
+f.CompileCode = function(input)
+ local compiledCode = {};
  local f_scope = {
-   emit = function()  ... end,
+   emit = function(code)  
+     if(code) then
+       compiledCode[#compiledCode+1] = code;
+     else
+       compiledCode[#compiledCode+1] = input:GetCodeAsString();
+     end
+   end,
    -- helper function to get input params
-   params = function()  ...  end, 
-   -- init with an instance
-   init = function(input)  .. end
+   params = function(name)  return input:GetParams(name)  end, 
+   p1 = input:GetParams("p1"),
+   p2 = input:GetParams("p2"),
  };
 
  local function compile(input)
-   init(input);
    emit("push()\n")
    emit("scale( ")
    emit(params("p1"))
    emit("p3)\n")
+   emit(); -- emit all code
    emit("pop()\n")
  end
 
- setfenv(compile, f_scope);
- f.compiler = compile;
+ setfenv(compile, f_scope);    
+ compile();
+ return compiledCode;
+end
+
 end
 ```
 
