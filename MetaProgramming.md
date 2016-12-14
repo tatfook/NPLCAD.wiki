@@ -77,7 +77,7 @@ def("scale", p1, p2) {
 }
 ```
 It will translate to following code after compilation using AST. 
-```
+```lua
 do
  local f = nplp.FuncExpression:new():init("scale");
  nplp.register(f);
@@ -94,7 +94,7 @@ do
    init(input);
    emit("push()\n")
    emit("scale( ")
-   params("p1")
+   emit(params("p1"))
    emit("p3)\n")
    emit("pop()\n")
  end
