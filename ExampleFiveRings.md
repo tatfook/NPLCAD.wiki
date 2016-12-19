@@ -4,18 +4,18 @@ local radius = 10;
 local inner_radius = radius * 0.8;
 local thickness = 4;  -- thickness
 
-local positions = {
-  {-22, 0, 0 },
-  {-11, 0, -9 },
-  {0, 0, 0 },
-  {11, 0, -9 },
-  {22, 0, 0 },
-  {-22, 0, 0 },
+local rings = {
+  {pos = {-22, 0, 0 }, color="red"},
+  {pos = {-11, 0, -9 }, color="green"},
+  {pos = {0, 0, 0 }, color="black"},
+  {pos = {11, 0, -9 }, color="yellow"},
+  {pos = {22, 0, 0 }, color="blue"},
 }
 
-local function CreateRing(position)
+local function CreateRing(pos, c)
    push();
-     translate(position);
+     color(c);
+     translate(pos);
         difference();
           cylinder({ r = radius, h = thickness });
           cylinder({ r = inner_radius, h = thickness } );
@@ -25,7 +25,8 @@ end
 
 union();
 scale(0.2);
-for i=1, #positions do
-    CreateRing(positions[i]);
+for i=1, #rings do
+    local ring = rings[i];
+    CreateRing(ring.pos, ring.color);
 end
 ```
