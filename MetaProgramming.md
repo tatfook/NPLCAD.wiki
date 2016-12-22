@@ -118,6 +118,11 @@ end
 ```
 
 
+## features
+- namespaces:  `A.B.C(){}`
+- test case with lua syntax: such as `A({}){ {}  }`
+- generate and print errors
+
 References:
 
 - https://github.com/fab13n/metalua   (for lexer, compiler and meta-language syntax)
