@@ -119,9 +119,70 @@ end
 
 
 ## features
-- namespaces:  `A.B.C(){}`
+- [dropped]namespaces:  `A.B.C(){}`
+```
+def("A.B.C")
+```
 - test case with lua syntax: such as `A({}){ {}  }`
-- generate and print errors
+- generate and print errors: def("aaa"){ }
+```
+-- [string "?"]:1: ')' expected near '<eof>' <Syntax error>
+log("<syntax error>[string "echo('hello'"]:1: ')' expected near '<eof>'")
+```
+- test line numbers
+```
+assert(debug.getinfo(1, "nSl").currentline == 1)
+```
+- invoke custom functions without `()` like `A.B.C{}`
+- replace code `func "" with func("")`
+- add ast manipulation functions in side `+{}`
+  - emit(code, linenumber): 
+     - @param linenumber: if nil, insert at current line. if -1, append to front. if [1,oo], try to emit at given line.
+
+```
+def("linenumber"){
+local a=1;
+a=a+1;
++{emit("a=a+1")}
++{emit("a=a+2", 4)}
++{emit(nil, 0)}
+}
+
+linenumber{ -- assert(line==1)
+  a=a+8
+  a=a+9 -- assert(line==3)
+  a=a+10
+}
+
+
+local a=1;a=a+1;a=a+1;\n
+a=a+8\n
+a=a+9\n
+a=a+2;a=a+10\n
+```
+- helper functions on ast node that can be used inside +{}
+```
+def("circle"){
+-- mode: strict
++{
+local lines = ast:tolines();
+for i=1, #lines do
+   local line = lines[i];
+   local radius = line:match("radius[%D]*([%d%.]+)")
+   if(radius) then
+      ast:replaceLine(i, format("drawingapi.drawcircle(%d)", radius));
+   end
+end
+}
+}
+
+circle {  I want a circle with radius 2.0
+}
+circle {  I want a circle with radius 3.0
+}
+
+```
+-- support (...)
 
 References:
 
