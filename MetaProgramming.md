@@ -117,6 +117,88 @@ end
 end
 ```
 
+```lua
+-- base class compile method
+function FuncExpression:Compile(ast)
+   local lines = self:CompileCode(ast);
+   local sourceCode = table.concat(lines);
+   if(sourceCode) then
+      local final_ast = self:LoadAstFromString(sourceCode, self.filename, self.nLineOffset)
+      --recursively define if there is any custom functions in the ast that needs translation. 
+      for any custom function in final_ast do
+           call inner custom function's compile recursively. 
+      end
+      return final_ast;
+   end
+end
+
+-- virtual function: just return as it is. 
+function FuncExpression:CompileCode(ast)
+   return {ast:tostring()};
+end
+
+-- def function implementation
+function FuncExpressionDef:CompileCode(ast)
+   local mode = self:GetModeFromAst(ast);
+   local f = nplp.FuncExpression:new():init(ast:getparam(1));
+   f:setmode(mode); -- mode can be strict, line, tokens, etc. 
+   nplp.register(f);
+   
+   local compiledCode = {};
+ local f_scope = {
+   emit = function(code)  
+     if(code) then
+       compiledCode[#compiledCode+1] = code;
+     else
+       compiledCode[#compiledCode+1] = input:GetCodeAsString();
+     end
+   end,
+   -- helper function to get input params
+   params = function(name)  return input:GetParams(name)  end, 
+   p1 = input:GetParams("p1"),
+   p2 = input:GetParams("p2"),
+ };
+
+ local function compile()
+    for traverse ast do 
+       if ast is not 
+    end
+ end
+
+ setfenv(compile, f_scope);    
+ compiledCode[#compiledCode+1] = {[[return function(ast) 
+local compiledCode = {};
+ local f_scope = {
+   emit = function(code)  
+     if(code) then
+       compiledCode[#compiledCode+1] = code;
+     else
+       compiledCode[#compiledCode+1] = input:GetCodeAsString();
+     end
+   end,
+   -- helper function to get input params
+   params = function(name)  return input:GetParams(name)  end, 
+   p1 = input:GetParams("p1"),
+   p2 = input:GetParams("p2"),
+ };
+
+ local function compile()
+   
+
+]]}
+ compile();
+
+ compiledCode[#compiledCode+1] = {[[ 
+end
+
+ setfenv(compile, f_scope);    
+ compile();
+ return compiledCode;
+end ]]}
+ f.CompileCode = pcall(loadstring(compiledCode))
+ return {nil};
+end
+```
 
 ## features
 - [dropped]namespaces:  `A.B.C(){}`
