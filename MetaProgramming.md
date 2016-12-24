@@ -145,23 +145,14 @@ function FuncExpressionDef:CompileCode(ast)
    nplp.register(f);
    
    local compiledCode = {};
- local f_scope = {
-   emit = function(code)  
-     if(code) then
-       compiledCode[#compiledCode+1] = code;
-     else
-       compiledCode[#compiledCode+1] = input:GetCodeAsString();
-     end
-   end,
-   -- helper function to get input params
-   params = function(name)  return input:GetParams(name)  end, 
-   p1 = input:GetParams("p1"),
-   p2 = input:GetParams("p2"),
- };
-
+ 
  local function compile()
     for traverse ast do 
-       if ast is not 
+       if ast is not +{}, 
+         generate emit (ast)
+       else
+         genterate ast to string to compiledCode
+       end
     end
  end
 
