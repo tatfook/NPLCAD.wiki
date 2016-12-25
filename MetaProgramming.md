@@ -236,7 +236,7 @@ a=a+2;a=a+10\n
 - helper functions on ast node that can be used inside +{}
 ```
 def("circle"){
--- mode: strict
+-- mode: unstrict
 +{
 local lines = ast:tolines();
 for i=1, #lines do
@@ -249,12 +249,29 @@ end
 }
 }
 
-circle {  I want a circle with radius 2.0
-}
-circle {  I want a circle with radius 3.0
-}
+circle {  I want a circle with radius 2.0 }
+circle {  I want a circle with radius 3.0 }
 
 ```
+
+
+```
+def("PlusEqual"){
+   +{
+      nplp.addstatement("+","=", ...})
+      emit() 
+   }
+}
+
+def("CodeSlice"){
+   +{ for i=1, 10 do }  -- 
+      circle(i);        -- emit("circle(i), 2)")
+   +{ end }             --
+}
+
+
+```
+
 -- support (...)
 
 References:
