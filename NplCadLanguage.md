@@ -216,8 +216,6 @@ defineProperty({
     { name =  'key_int',		type =  'int',			initial =  20, min =  1, max =  100, step =  1, caption =  'Int' }, 
     { name =  'key_float',		type =  'float',		initial =  0, caption =  'Float' }, 
     { name =  'key_checkbox',	type =  'checkbox',		checked =  true, initial =  '20', caption =  'Checkbox' }, 
-	--radio:passed faild.
-    --{ name =  'key_radio',		type =  'radio',		initial =  '', checked = true, caption =  'Radio' }, 
     { name =  'key_color',		type =  'color',		initial =  '#FFB431', caption =  'Color' }, 
     { name =  'key_date',		type =  'date',			initial =  '', min =  '1915-01-01', max =  '2015-12-31', caption =  'Date', placeholder =  'YYYY-MM-DD' }, 
     { name =  'key_email',		type =  'email',		initial =  '', caption =  'Email' }, 
@@ -236,7 +234,6 @@ output("text");
 output("int");
 output("float");
 output("checkbox");
---output("radio");
 output("color");
 output("date");
 output("email");
