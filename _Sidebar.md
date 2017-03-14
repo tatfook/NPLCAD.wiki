@@ -1,5 +1,5 @@
 - [介绍和安装](home)
-- [NPLCAD命令大全](NPL CAD Language)
+- [NPLCAD命令大全](NplCadLanguage)
 - 例子
  - [[ExampleParameterModel]]
  - [[ExampleFiveRings]]
