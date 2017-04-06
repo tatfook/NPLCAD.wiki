@@ -11,7 +11,9 @@
 - [Constructive solid geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry)
 ### Open Source library
 - [Open Cascade](https://en.wikipedia.org/wiki/Open_Cascade_Technology)
-### Software
+- [Cgal](http://www.cgal.org/)
+- [CGAL and the Boost Graph Library](http://doc.cgal.org/latest/BGL/group__PkgBGL.html)
+### Related Projects
 - [OpenSCAD](http://www.openscad.org/about.html)
 - [FreeCAD Feature List](https://www.freecadweb.org/wiki/Feature_list) 
 - [FreeCAD User Hub](https://www.freecadweb.org/wiki/User_hub)
