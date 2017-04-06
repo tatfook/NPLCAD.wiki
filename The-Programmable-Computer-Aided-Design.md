@@ -1,4 +1,4 @@
-## Boundary representation
+## Boundary Representation
 Boundary representation models are composed of two parts: topology and geometry (surfaces, curves and points).
 
 The main topological items are: faces, edges and vertices. 
@@ -6,15 +6,15 @@ The main topological items are: faces, edges and vertices.
 A face is a bounded portion of a surface; an edge is a bounded piece of a curve and a vertex lies at a point. Other elements are the shell (a set of connected faces), the loop (a circuit of edges bounding a face) and loop-edge links (also known as winged edge links or half-edges) which are used to create the edge circuits. The edges are like the edges of a table, bounding a surface portion. 
 
 Compared to the constructive solid geometry (CSG) representation, which uses only primitive objects and Boolean operations to combine them, boundary representation is more flexible and has a much richer operation set. In addition to the Boolean operations, B-rep has extrusion (or sweeping), chamfer, blending, drafting, shelling, tweaking and other operations which make use of these.
-## Constructive solid geometry
+## Constructive Solid Geometry
 Constructive solid geometry (CSG) connotes a family of schemes for representing rigid solids as Boolean constructions or combinations of primitives via the regularized set operations discussed above. 
 
-CSG and boundary representations are currently the most important representation schemes for solids.
+_**CSG and Boundary Representations are currently the most important representation schemes for solids.**_
 
 CSG representations take the form of ordered binary trees where non-terminal nodes represent either rigid transformations (orientation preserving isometries) or regularized set operations. Terminal nodes are primitive leaves that represent closed regular sets. The semantics of CSG representations is clear. Each subtree represents a set resulting from applying the indicated transformations/regularized set operations on the set represented by the primitive leaves of the subtree. 
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling) is a consistent set of principles for mathematical and computer modeling of three-dimensional solids
-- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) The history of B-rep
+- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) **_The history of B-rep and CAD_**
 - [Boundary representation](http://www.cgeo.ulg.ac.be/CAO/CAD_07.pdf) A pdf of Solid models and B-rep
 - [Topology](https://en.wikipedia.org/wiki/Topology) The introduction of Topology
 - [Euler operation](https://en.wikipedia.org/wiki/Euler_operator) The Euler operators modify the graph of connections to add or remove details of a mesh while preserving its topology.
@@ -22,7 +22,7 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 - [Euler operation](http://www.cs.utah.edu/~xchen/euler-doc) The Euler operators implementation
 - [Euler operation](http://doc.cgal.org/latest/BGL/group__PkgBGLEulerOperations.html) The Euler operators in cgal/boost
 - [Constructive solid geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) In 3D computer graphics and CAD CSG is often used in procedural modeling
-### Open Source library
+### Open Source Library
 - [Open Cascade](https://en.wikipedia.org/wiki/Open_Cascade_Technology)
 - [Cgal](http://www.cgal.org/)
 - [CGAL and the Boost Graph Library](http://doc.cgal.org/latest/BGL/group__PkgBGL.html)
