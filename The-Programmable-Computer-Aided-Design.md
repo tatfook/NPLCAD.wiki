@@ -7,7 +7,7 @@ Compared to the constructive solid geometry (CSG) representation, which uses onl
 Constructive solid geometry (CSG) connotes a family of schemes for representing rigid solids as Boolean constructions or combinations of primitives via the regularized set operations discussed above. CSG and boundary representations are currently the most important representation schemes for solids. CSG representations take the form of ordered binary trees where non-terminal nodes represent either rigid transformations (orientation preserving isometries) or regularized set operations. Terminal nodes are primitive leaves that represent closed regular sets. The semantics of CSG representations is clear. Each subtree represents a set resulting from applying the indicated transformations/regularized set operations on the set represented by the primitive leaves of the subtree. 
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling) is a consistent set of principles for mathematical and computer modeling of three-dimensional solids
-- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) models are composed of two parts: topology and geometry (surfaces, curves and points). The main topological items are: faces, edges and vertices
+- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) The history of B-rep
 - [Boundary representation](http://www.cgeo.ulg.ac.be/CAO/CAD_07.pdf) A pdf of Solid models and B-rep
 - [Topology](https://en.wikipedia.org/wiki/Topology) The introduction of Topology
 - [Euler operation](https://en.wikipedia.org/wiki/Euler_operator) The Euler operators modify the graph of connections to add or remove details of a mesh while preserving its topology.
