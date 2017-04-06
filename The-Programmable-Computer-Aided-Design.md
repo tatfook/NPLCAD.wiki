@@ -2,7 +2,8 @@
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling)
 - [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) Boundary representation models are composed of two parts: topology and geometry (surfaces, curves and points). The main topological items are: faces, edges and vertices
-- [Boundary representation](http://www.cgeo.ulg.ac.be/CAO/CAD_07.pdf) Solid models and B-rep
+- [Boundary representation](http://www.cgeo.ulg.ac.be/CAO/CAD_07.pdf) A pdf of Solid models and B-rep
+- [Topology](https://en.wikipedia.org/wiki/Topology) The introduction of Topology
 - [Euler operation](https://en.wikipedia.org/wiki/Euler_operator) The Euler operators modify the graph of connections to add or remove details of a mesh while preserving its topology.
 - [Euler operation](https://www.cs.mtu.edu/~shene/COURSES/cs3621/NOTES/model/euler-op.html) The Euler operators implementation
 - [Euler operation](http://www.cs.utah.edu/~xchen/euler-doc) The Euler operators implementation
