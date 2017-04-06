@@ -1,4 +1,3 @@
-# The Programmable Computer Aided Design
 ## Boundary representation
 Boundary representation models are composed of two parts: topology and geometry (surfaces, curves and points).
 
