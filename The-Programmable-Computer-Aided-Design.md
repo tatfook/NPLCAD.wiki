@@ -14,6 +14,8 @@
 - [Cgal](http://www.cgal.org/)
 - [CGAL and the Boost Graph Library](http://doc.cgal.org/latest/BGL/group__PkgBGL.html)
 - [Parametric 2D and 3D modeler written in pure javascript](https://github.com/xibyte/jsketcher)
+- [OpenSCAD + JavaScript](https://github.com/Spiritdude/OpenJSCAD.org)
+- [Csg on meshes using BSP trees in JavaScrip](https://github.com/evanw/csg.js)
 ### Related Projects
 - [OpenSCAD](http://www.openscad.org/about.html)
 - [FreeCAD Feature List](https://www.freecadweb.org/wiki/Feature_list) 
