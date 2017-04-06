@@ -31,7 +31,7 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 - [OpenSCAD + JavaScript](https://github.com/Spiritdude/OpenJSCAD.org)
 - [Csg on meshes using BSP trees in JavaScrip](https://github.com/evanw/csg.js)
 ### Related Projects
-- [The Onshape Standard Library](https://cad.onshape.com/FsDoc/library.html)
+- [Onshape Standard Library](https://cad.onshape.com/FsDoc/library.html)
 - [OpenSCAD](http://www.openscad.org/about.html)
 - [FreeCAD Feature List](https://www.freecadweb.org/wiki/Feature_list) 
 - [FreeCAD User Hub](https://www.freecadweb.org/wiki/User_hub)
