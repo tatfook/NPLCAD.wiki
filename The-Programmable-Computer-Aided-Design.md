@@ -1,7 +1,7 @@
 # The Programmable Computer Aided Design
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling)
-- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) The history of B-rep
+- [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) Boundary representation models are composed of two parts: topology and geometry (surfaces, curves and points). The main topological items are: faces, edges and vertices
 - [Boundary representation](http://www.cgeo.ulg.ac.be/CAO/CAD_07.pdf) Solid models and B-rep
 - [Euler operation](https://en.wikipedia.org/wiki/Euler_operator) The Euler operators modify the graph of connections to add or remove details of a mesh while preserving its topology.
 - [Euler operation](https://www.cs.mtu.edu/~shene/COURSES/cs3621/NOTES/model/euler-op.html) The Euler operators implementation
