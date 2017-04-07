@@ -38,3 +38,5 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 - [FreeCAD PartDesign Module](https://www.freecadweb.org/wiki/PartDesign_Workbench) 
 - [FreeCAD Sketcher Module](https://www.freecadweb.org/wiki/Sketcher_Workbench)
 - [ACIS](https://en.wikipedia.org/wiki/ACIS) is a geometric modeling kernel developed by Spatial Corporation (formerly Spatial Technology)
+### Books
+- **[Boundary Representation Modelling Techniques 2006th Edition]** on [Amazon](https://www.amazon.com/Boundary-Representation-Modelling-Techniques-Stroud/dp/1846283124/ref=sr_1_1?ie=UTF8&qid=1491547664&sr=8-1&keywords=Boundary+Representation) or [PDF](http://vdisk.weibo.com/s/uF2XFZ2G5rD1R)
