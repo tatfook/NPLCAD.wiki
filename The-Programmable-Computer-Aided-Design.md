@@ -37,3 +37,4 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 - [FreeCAD Part Module](https://www.freecadweb.org/wiki/Part_Module) 
 - [FreeCAD PartDesign Module](https://www.freecadweb.org/wiki/PartDesign_Workbench) 
 - [FreeCAD Sketcher Module](https://www.freecadweb.org/wiki/Sketcher_Workbench)
+- [ACIS](https://en.wikipedia.org/wiki/ACIS) is a geometric modeling kernel developed by Spatial Corporation (formerly Spatial Technology)
