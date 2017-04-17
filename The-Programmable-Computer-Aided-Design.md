@@ -16,6 +16,8 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 ### The difference between Brep and CSG
 CSG models the part as a tree structure where the leaves are positioned primitive objects and the intermediate nodes are Boolean operations to combine them. 
 Boundary Representation models the ‘skin’, the interface between solid and non-solid.
+![image](https://cloud.githubusercontent.com/assets/5885941/25085966/7e77c7b2-2397-11e7-96ea-0b6ded8cfd00.png)
+
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling) is a consistent set of principles for mathematical and computer modeling of three-dimensional solids
 - [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) **_The history of B-rep and CAD_**
