@@ -23,7 +23,8 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 - [Euler operation](http://doc.cgal.org/latest/BGL/group__PkgBGLEulerOperations.html) The Euler operators in cgal/boost
 - [Constructive solid geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) In 3D computer graphics and CAD CSG is often used in procedural modeling
 ### Open Source Library
-- [Open Cascade](https://en.wikipedia.org/wiki/Open_Cascade_Technology)
+- [Open Cascade Wiki](https://en.wikipedia.org/wiki/Open_Cascade_Technology) 
+- [Open Cascade Source](https://www.opencascade.com/content/latest-release)
 - [Cgal](http://www.cgal.org/)
 - [CGAL and the Boost Graph Library](http://doc.cgal.org/latest/BGL/group__PkgBGL.html)
 - [Parametric 2D and 3D modeler written in pure javascript](https://github.com/xibyte/jsketcher)
