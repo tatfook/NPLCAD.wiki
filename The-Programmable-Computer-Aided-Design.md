@@ -12,6 +12,10 @@ Constructive solid geometry (CSG) connotes a family of schemes for representing 
 _**CSG and Boundary Representations are currently the most important representation schemes for solids.**_
 
 CSG representations take the form of ordered binary trees where non-terminal nodes represent either rigid transformations (orientation preserving isometries) or regularized set operations. Terminal nodes are primitive leaves that represent closed regular sets. The semantics of CSG representations is clear. Each subtree represents a set resulting from applying the indicated transformations/regularized set operations on the set represented by the primitive leaves of the subtree. 
+
+### The difference between Brep and CSG
+CSG models the part as a tree structure where the leaves are positioned primitive objects and the intermediate nodes are Boolean operations to combine them. 
+Boundary Representation models the ‘skin’, the interface between solid and non-solid.
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling) is a consistent set of principles for mathematical and computer modeling of three-dimensional solids
 - [Boundary representation](https://en.wikipedia.org/wiki/Boundary_representation) **_The history of B-rep and CAD_**
