@@ -28,6 +28,7 @@ Boundary Representation models the ‘skin’, the interface between solid and n
 - [Euler operation](http://www.cs.utah.edu/~xchen/euler-doc) The Euler operators implementation
 - [Euler operation](http://doc.cgal.org/latest/BGL/group__PkgBGLEulerOperations.html) The Euler operators in cgal/boost
 - [Constructive solid geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) In 3D computer graphics and CAD CSG is often used in procedural modeling
+- [NURBS](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline)
 ### Open Source Library
 - [Open Cascade Wiki](https://en.wikipedia.org/wiki/Open_Cascade_Technology) 
 - [Open Cascade Source](https://www.opencascade.com/content/latest-release)
@@ -36,6 +37,7 @@ Boundary Representation models the ‘skin’, the interface between solid and n
 - [Parametric 2D and 3D modeler written in pure javascript](https://github.com/xibyte/jsketcher)
 - [OpenSCAD + JavaScript](https://github.com/Spiritdude/OpenJSCAD.org)
 - [Csg on meshes using BSP trees in JavaScrip](https://github.com/evanw/csg.js)
+- [Verb NURBS](https://github.com/pboyer/verb)
 ### Related Projects
 - [Onshape Standard Library](https://cad.onshape.com/FsDoc/library.html)
 - [OpenSCAD](http://www.openscad.org/about.html)
