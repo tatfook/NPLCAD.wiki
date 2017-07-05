@@ -51,3 +51,4 @@ Boundary Representation models the ‘skin’, the interface between solid and n
 ### Books
 - **[Boundary Representation Modelling Techniques 2006th Edition]** on [Amazon](https://www.amazon.com/Boundary-Representation-Modelling-Techniques-Stroud/dp/1846283124/ref=sr_1_1?ie=UTF8&qid=1491547664&sr=8-1&keywords=Boundary+Representation) or [PDF](http://vdisk.weibo.com/s/uF2XFZ2G5rD1R)
 - **[Solid Modelling and CAD Systems: How to Survive a CAD System 2011th Edition]** on [Amazon](https://www.amazon.com/Solid-Modelling-CAD-Systems-Survive/dp/0857292587/ref=mt_hardcover?_encoding=UTF8&me=) or [PDF](https://archive.org/details/Solid_Modelling_and_CAD_Systems)
+- **[An Introduction to Solid Modeling]** on [Amazon](https://www.amazon.com/Introduction-Solid-Modeling-Martti-Mantyla/dp/0716780151/ref=sr_1_3?ie=UTF8&qid=1499247669&sr=8-3&keywords=An+Introduction+to+Solid+Modeling)
