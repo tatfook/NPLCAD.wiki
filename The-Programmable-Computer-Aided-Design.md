@@ -29,6 +29,7 @@ Boundary Representation models the ‘skin’, the interface between solid and n
 - [Euler operation](http://doc.cgal.org/latest/BGL/group__PkgBGLEulerOperations.html) The Euler operators in cgal/boost
 - [Constructive solid geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) In 3D computer graphics and CAD CSG is often used in procedural modeling
 - [NURBS](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline)
+- [half-edge data structure](https://en.wikipedia.org/wiki/Doubly_connected_edge_list)
 ### Open Source Library
 - [Open Cascade Wiki](https://en.wikipedia.org/wiki/Open_Cascade_Technology) 
 - [Open Cascade Source](https://www.opencascade.com/content/latest-release)
