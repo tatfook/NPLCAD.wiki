@@ -17,6 +17,7 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 CSG models the part as a tree structure where the leaves are positioned primitive objects and the intermediate nodes are Boolean operations to combine them. 
 Boundary Representation models the ‘skin’, the interface between solid and non-solid.
 ![image](https://cloud.githubusercontent.com/assets/5885941/25085966/7e77c7b2-2397-11e7-96ea-0b6ded8cfd00.png)
+![image](https://user-images.githubusercontent.com/5885941/27904169-5b724f7e-626e-11e7-8d6b-a6fbf85cc15e.png)
 
 ### Basic Knowledge
 - [Solid modeling](https://en.wikipedia.org/wiki/Solid_modeling) is a consistent set of principles for mathematical and computer modeling of three-dimensional solids
