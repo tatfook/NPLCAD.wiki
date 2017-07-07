@@ -30,13 +30,24 @@ CSG models the part as a tree structure where the leaves are positioned primitiv
 - Face
 - Shell
 #### Operations
+- Boolean
 - Extrusion 
-- Chamfer
-- Blending
-- Drafting
-- Shelling
+- Reflect
+- Setsurf
 - Tweaking 
+- Drafting
+- Chamfering
+- Blending
+- Shelling
+- Unfolding
+- Giving sheet objects thickness
+- Filling
+- Giving wire objects thickness
+- Lofting
+- Patterns
+- Customs
 #### Constraints
+#### Sketch
 #### Data structure
 - Halfedge graph
 - KD tree
