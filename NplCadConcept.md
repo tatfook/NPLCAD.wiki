@@ -63,6 +63,12 @@ Containing all possible Euler operators, 99 in all.
 ![image](https://user-images.githubusercontent.com/5885941/27942565-68239a74-630a-11e7-8c5b-c0244c5abca9.png)
 ![image](https://user-images.githubusercontent.com/5885941/27942573-8025eaa0-630a-11e7-95fe-660df3f1ddaf.png)
 #### Constraints
+- Point-Point
+- Point-Line
+- Point-Plane
+- Line-Line
+- Line-Plane
+- Plane-Plane
 #### Sketch
 #### Data structure
 - Halfedge graph
