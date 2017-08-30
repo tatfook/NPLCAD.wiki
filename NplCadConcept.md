@@ -17,6 +17,7 @@ CSG representations take the form of ordered binary trees where non-terminal nod
 CSG models the part as a tree structure where the leaves are positioned primitive objects and the intermediate nodes are Boolean operations to combine them. Boundary Representation models the ‘skin’, the interface between solid and non-solid.
 ![image](https://cloud.githubusercontent.com/assets/5885941/25085966/7e77c7b2-2397-11e7-96ea-0b6ded8cfd00.png)
 ![image](https://user-images.githubusercontent.com/5885941/27904169-5b724f7e-626e-11e7-8d6b-a6fbf85cc15e.png)
+![image](https://user-images.githubusercontent.com/5885941/29810787-d10e21ba-8cd3-11e7-94bf-ddfb13b10502.png)
 ### Foundational Classes
 #### Geometry
 - Point
@@ -62,6 +63,9 @@ Containing all possible Euler operators, 99 in all.
 - Full list
 ![image](https://user-images.githubusercontent.com/5885941/27942565-68239a74-630a-11e7-8c5b-c0244c5abca9.png)
 ![image](https://user-images.githubusercontent.com/5885941/27942573-8025eaa0-630a-11e7-95fe-660df3f1ddaf.png)
+
+#### Sketch
+
 #### Constraints
 - Point-Point
 - Point-Line
@@ -69,7 +73,8 @@ Containing all possible Euler operators, 99 in all.
 - Line-Line
 - Line-Plane
 - Plane-Plane
-#### Sketch
-#### Data structure
-- Halfedge graph
+
+#### Data structures
+- Winged edge
+- Half edge
 - KD tree
