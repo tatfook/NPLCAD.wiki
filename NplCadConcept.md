@@ -64,7 +64,7 @@ Containing all possible Euler operators, 99 in all.
 ![image](https://user-images.githubusercontent.com/5885941/27942565-68239a74-630a-11e7-8c5b-c0244c5abca9.png)
 ![image](https://user-images.githubusercontent.com/5885941/27942573-8025eaa0-630a-11e7-95fe-660df3f1ddaf.png)
 
-### Features
+#### Features
 ![image](https://user-images.githubusercontent.com/5885941/30958179-ebac4076-a46e-11e7-95ff-c34e5b315c39.png)
 
 #### Sketch
