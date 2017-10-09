@@ -81,3 +81,7 @@ Containing all possible Euler operators, 99 in all.
 - Winged edge
 - Half edge
 - KD tree
+#### Online resources
+- [jsketcher](https://github.com/xibyte/jsketcher)
+- [oce](https://github.com/tpaviot/oce)
+- [modeling data](https://www.opencascade.com/doc/occt-7.1.0/overview/html/technical_overview.html#OCCT_TOVW_SECTION_3)
